@@ -1,0 +1,13 @@
+{
+  "splits_dir": "D:\\Ai+\\ml\\splits",
+  "out_dir": "D:\\Ai+\\ml\\checkpoints",
+  "epochs": 300,
+  "batch_size": 64,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "grad_weight": 0.5,
+  "hidden_dim": 256,
+  "num_blocks": 5,
+  "dropout": 0.05,
+  "seed": 42
+}

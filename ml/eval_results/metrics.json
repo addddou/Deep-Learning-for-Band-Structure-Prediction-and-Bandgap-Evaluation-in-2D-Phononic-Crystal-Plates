@@ -1,0 +1,28 @@
+{
+  "test_samples": 409,
+  "overall": {
+    "MAE_kHz": 0.07314837723970413,
+    "RMSE_kHz": 0.10854999721050262,
+    "R2": 0.9999945106865725
+  },
+  "low_branch": {
+    "MAE_kHz": 0.055670589208602905,
+    "RMSE_kHz": 0.0899277776479721,
+    "R2": 0.9999915448022008
+  },
+  "high_branch": {
+    "MAE_kHz": 0.09062616527080536,
+    "RMSE_kHz": 0.12441543489694595,
+    "R2": 0.9999856527062481
+  },
+  "bandgap": {
+    "true_bandgap_ratio": 0.4743276283618582,
+    "bandgap_existence_acc": 0.9975550122249389,
+    "bandgap_existence_f1": 0.9974160206718347,
+    "num_true_bandgap_samples": 194,
+    "width_MAE_kHz": 0.28838399052619934,
+    "width_RMSE_kHz": 0.3686157464981079,
+    "center_MAE_kHz": 0.10783177614212036,
+    "center_RMSE_kHz": 0.1507100611925125
+  }
+}
